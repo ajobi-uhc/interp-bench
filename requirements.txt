@@ -1,0 +1,6 @@
+anthropic
+mcp
+pydantic
+numpy
+sentence-transformers
+torch
